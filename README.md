@@ -1,3 +1,4 @@
+
 # AI-Powered Cyber Security Scanner
 
 ## Features
@@ -56,3 +57,7 @@ Env vars (example):
 - `GET /report/{id}`
 
 
+
+# Radar-AI-Scan-and-Detect-risks-before-attackers-do
+AI Security Scanner — An intelligent vulnerability assessment platform that analyzes websites, detects security risks, and generates AI-powered penetration testing reports with actionable fixes.
+>>>>>>> f947e1d42282c5b546e7925b6c7ab7e2303ecb6c
