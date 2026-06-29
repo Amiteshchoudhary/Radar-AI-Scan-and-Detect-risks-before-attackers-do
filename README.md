@@ -71,3 +71,6 @@ AI Security Scanner — An intelligent vulnerability assessment platform that an
 
 <img width="1918" height="1020" alt="image" src="https://github.com/user-attachments/assets/8321dafb-559f-41b0-a13d-8451ea713181" />
 
+<img width="1918" height="978" alt="image" src="https://github.com/user-attachments/assets/7b16fb6b-ffe6-409b-b6d9-c890502549a8" />
+
+
