@@ -57,7 +57,17 @@ Env vars (example):
 - `GET /report/{id}`
 
 
-
 # Radar-AI-Scan-and-Detect-risks-before-attackers-do
 AI Security Scanner — An intelligent vulnerability assessment platform that analyzes websites, detects security risks, and generates AI-powered penetration testing reports with actionable fixes.
 >>>>>>> f947e1d42282c5b546e7925b6c7ab7e2303ecb6c
+
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/a3b6e080-bff7-4962-8d96-0a2c5a905621" />
+
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/8deb6f40-851d-49f2-b0d8-ca78d20a4627" />
+
+<img width="1918" height="988" alt="image" src="https://github.com/user-attachments/assets/89ea2e50-29b6-48bc-8e46-6b6ca628da89" />
+
+<img width="1918" height="1036" alt="image" src="https://github.com/user-attachments/assets/90f49127-32f7-4794-9370-3c260ffaa1ca" />
+
+<img width="1918" height="1020" alt="image" src="https://github.com/user-attachments/assets/8321dafb-559f-41b0-a13d-8451ea713181" />
+
